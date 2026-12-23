@@ -1,48 +1,54 @@
-<h1 align="center">Abdelrahman Mansour</h1>
-<p align="center"><b>Backend &amp; DevOps Engineer</b> · NestJS · TypeScript · PostgreSQL · Docker</p>
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/abdelrhman-mansour-0ba40a23a"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:abdelrahman.mansour059@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
-  <a href="./PROJECTS.md"><img src="https://img.shields.io/badge/All%20projects-45%2B-0e75b6?style=flat-square"/></a>
+  <a href="https://am-portfolio-mocha-seven.vercel.app/en/"><img src="./assets/banner.png" alt="Abdelrahman Mansour, Backend and DevOps engineer. From request to 200 OK: backends you can rely on." width="100%"/></a>
 </p>
 
-I build backends for real businesses in Saudi Arabia and Egypt, then I deploy and run them myself: Linux servers, Docker, Nginx, CI/CD and zero-downtime releases. Most of my work is client code in private repos, so below are the live products and a short write-up of what I built in each.
-
-- 🏢 **Now:** Backend Engineer at **Sidaq**: a school platform, an AI tutor built on RAG, payments and shipping integrations
-- 🧰 **Freelance:** multi-tenant SaaS, an AI resume (ATS) platform, servers for 8 client projects
-- 🎓 B.Sc. Computer Science &amp; AI, GPA 3.59 (Excellent)
-
-## ⭐ Featured work
-
-| | Project | What I did | |
-|---|---|---|---|
-| 🏫 | **Lamh + Sanad** · school platform and AI tutor (KSA) | Backend, the production server, and a RAG tutor that answers from school textbooks and writes exams | [Case study](./projects/lamh-sanad.md) · [Live](https://lamhksa.com) |
-| 💊 | **ICS Commerce** · one commerce engine, many stores | Core contributor (260+ commits): multi-currency, stock reservation, wallets, delivery OTP. Runs as multi-vendor, single store or B2B | [Case study](./projects/ics-commerce.md) · [Live](https://ghanempharmacy.com) |
-| 📄 | **Jahez** · career and resume platform (KSA) | Built it end to end, including an ATS agent that scores Arabic and English CVs with Gemini | [Case study](./projects/jahez.md) · [Live](https://jahez-saudi.com) |
-| 🍽 | **MenuX** · multi-tenant digital menu SaaS | NestJS API with tenant isolation and RBAC, CI/CD with blue-green deploys and automatic rollback | [Case study](./projects/menux.md) · [Live](https://www.menux.tech) |
-| 📇 | **MVLeads** · bilingual sales CRM | Lead capture and assignment across branches, one inbox for Messenger and social channels | [Case study](./projects/mvleads.md) · [Live](https://www.mvleads.app/en) |
-| 🚗 | **Car dealership platforms** · Alkhedr, Autogate, Albadr, Source | Marketplace backends, dealer dashboards, offers, chatbot and lead pipelines | [Case study](./projects/car-platforms.md) · [Live](https://www.alkhedrcars.com) |
-
-➡️ **[See all 45+ projects by company](./PROJECTS.md)**
-
-## 🛠 How I work
-
-- **Backend:** NestJS, Express, REST, WebSockets, JWT, RBAC, Swagger, Jest e2e tests
-- **Data:** PostgreSQL with TypeORM migrations, MongoDB, Redis, BullMQ
-- **DevOps:** Docker Compose, Nginx, SSL, PM2, GitHub Actions, blue-green deploys
-- **Integrations:** Moyasar, Tabby, Odoo, J&amp;T Express, AJEX, Google Maps, Meta Messenger, WhatsApp
-- **AI:** RAG pipelines, Gemini, Azure Speech, self-hosted models
-
-## 📂 Open source
-
-| Repo | What it is |
-|---|---|
-| [healthcare-API](https://github.com/Abdelrhman989/healthcare-API) | Healthcare platform API: roles, appointments, Stripe payments, Socket.IO chat, video calls |
-| [smart-habit-tracker](https://github.com/Abdelrhman989/smart-habit-tracker) | Habit tracking API with MFA, OTP email, web push and CSV / PDF reports |
-| [portfolio_backend](https://github.com/Abdelrhman989/portfolio_backend) | NestJS + MongoDB API for a portfolio CMS, Dockerized |
-| [bookstore-api](https://github.com/Abdelrhman989/bookstore-api) | TypeScript REST API with a service layer, logging and Jest tests |
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Abdelrhman989/Abdelrhman989/output/pacman-contribution-graph.svg"/>
+  <b><a href="https://am-portfolio-mocha-seven.vercel.app/en/">Portfolio</a></b> ·
+  <a href="https://am-portfolio-mocha-seven.vercel.app/cv.pdf">CV</a> ·
+  <a href="https://www.linkedin.com/in/abdelrhman-mansour-0ba40a23a">LinkedIn</a> ·
+  <a href="mailto:abdelrahman.mansour059@gmail.com">Email</a>
 </p>
+
+I build backends for real businesses in Saudi Arabia and Egypt, then I deploy them and keep them running: Linux servers, Docker, Nginx, CI/CD and releases with no downtime.
+
+- **Full-time:** Backend Developer at **MenaVerse**, since 11/2025. ERP, CRM, field sales and car platforms.
+- **Freelance:** **Sidaq** since 07/2026 (school platform, AI tutor, online stores), **ICS** since 06/2026 (commerce engine), and my own clients since 01/2026.
+- **Open to:** a new full-time backend role, or a freelance project.
+
+## Selected work
+
+My client code is in private repos, so each case study explains the problem, the decisions and my part in it.
+
+**[ICS Commerce](https://am-portfolio-mocha-seven.vercel.app/en/work/ics-commerce/)** · [live](https://ghanempharmacy.com)<br>
+One commerce engine that runs many separate stores: single or multi vendor, single or multi branch, B2C or B2B.<br>
+*My part:* 703 of 1,202 commits. Multi-currency, stock reservation, wallets, delivery with OTP.
+
+**[Lamh + Sanad](https://am-portfolio-mocha-seven.vercel.app/en/work/lamh-sanad/)** · [live](https://lamhksa.com)<br>
+School platform in Saudi Arabia, with an AI tutor that answers from the school's own books.<br>
+*My part:* 227 of 228 Lamh commits, the production server, and the RAG pipeline on our own server.
+
+**[MV ERP](https://am-portfolio-mocha-seven.vercel.app/en/work/mv-erp/)** · [live](https://mverp.app)<br>
+Attendance, payroll, fleet and invoices in one system, instead of a giant Excel file.<br>
+*My part:* 397 of 549 commits, with one teammate.
+
+**[MVLeads](https://am-portfolio-mocha-seven.vercel.app/en/work/mvleads/)** · [live](https://www.mvleads.app/en)<br>
+Multi-company CRM with WhatsApp, Messenger, website and calls in one inbox.<br>
+*My part:* 308 of 520 commits. Test files went from 2 to 88.
+
+**[MenuX](https://am-portfolio-mocha-seven.vercel.app/en/work/menux/)** · [live](https://www.menux.tech)<br>
+Digital menus for restaurants and cafes, each with its own look.<br>
+*My part:* All of the backend, plus CI/CD with blue-green deploys and one-command rollback.
+
+**[Jahez](https://am-portfolio-mocha-seven.vercel.app/en/work/jahez/)** · [live](https://jahez-saudi.com)<br>
+Career platform in Saudi Arabia with an ATS that reads Arabic and English CVs.<br>
+*My part:* 71 of 80 backend commits: CV parsing, scoring and Gemini feedback.
+
+Also: [eight car platforms](https://am-portfolio-mocha-seven.vercel.app/en/work/cars/) in Saudi Arabia, and [the full project list](./PROJECTS.md).
+
+## What I work with
+
+- **Backend:** TypeScript, NestJS, Express, REST, Socket.IO, JWT, RBAC, Swagger, Jest
+- **Data:** PostgreSQL (TypeORM, Prisma), MongoDB, Redis, BullMQ
+- **DevOps:** Linux, Docker, Nginx, PM2, GitHub Actions, blue-green deploys
+- **AI:** RAG, self-hosted models, Gemini, Azure Speech, Python
+- **Integrations:** Moyasar, Tabby, Odoo, J&T Express, AJEX, Google Maps, Meta, WhatsApp
