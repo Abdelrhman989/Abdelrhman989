@@ -5,7 +5,7 @@
 <p align="center">
   <b><a href="https://am-portfolio-mocha-seven.vercel.app/en/">Portfolio</a></b> ·
   <a href="https://am-portfolio-mocha-seven.vercel.app/cv.pdf">CV</a> ·
-  <a href="https://www.linkedin.com/in/abdelrhman-mansour-0ba40a23a">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/abdelrahman-mansour-0ba40a23a">LinkedIn</a> ·
   <a href="mailto:abdelrahman.mansour059@gmail.com">Email</a>
 </p>
 
